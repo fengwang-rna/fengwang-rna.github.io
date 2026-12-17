@@ -10,44 +10,44 @@
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://fengwang-rna.github.io/">
 <link rel="canonical" href="https://fengwang-rna.github.io/">
-<meta name="theme-color" content="#030a07">
+<meta name="theme-color" content="#f4f8f5">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23030a07'/%3E%3Ctext x='5' y='23' font-family='monospace' font-size='18' font-weight='700' fill='%234dff9a'%3E%3E_%3C/text%3E%3C/svg%3E">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE personal online CV, "digital future" terminal
+/* VOICE personal online CV, "digital future" terminal (bright version)
    IDEA a shell session on a lab workstation, over a slowly scrolling genome browser
    PICTURE fixed background: ideogram, ruler, coverage, isoform models, spliced long reads, sequence
-   COLOUR green-black ground, phosphor mint ink, cyan prompt, amber dates, pink for highlights
+   COLOUR pale green-white ground, white terminal, dark ink, green prompt, blue links, amber dates, pink highlights
    TYPE JetBrains Mono throughout, Space Grotesk for the name
    LAYOUT one centred terminal window up to 1000px; stacks the two-column rows below 640px */
-:root{--bg:#030a07;--panel:#06140dde;--line:#1d4a33;--ink:#c3ffdd;--dim:#6fbf93;--hi:#4dff9a;--cy:#5fc4ff;--am:#ffd76a;--pk:#ff7ab8;color-scheme:dark}
+:root{--bg:#f4f8f5;--panel:#ffffffec;--line:#cfe0d6;--ink:#1d2b24;--dim:#5b7366;--hi:#0a7d43;--cy:#0b5fa5;--am:#9a5a00;--pk:#c2185b;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:15px/1.6 'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;overflow-x:clip}
-#genome{position:fixed;inset:0;width:100%;height:100%;z-index:0;opacity:.32;pointer-events:none}
+#genome{position:fixed;inset:0;width:100%;height:100%;z-index:0;opacity:.22;pointer-events:none}
 #genome .pan{animation:pan 140s linear infinite}
 @keyframes pan{to{transform:translateX(var(--shift))}}
 @media(prefers-reduced-motion:reduce){#genome .pan{animation:none}.cur{animation:none!important}}
 main{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding-block:calc(env(safe-area-inset-top,0px) + clamp(16px,5vw,56px)) clamp(24px,5vw,64px);padding-left:max(4vw,12px,env(safe-area-inset-left,0px));padding-right:max(4vw,12px,env(safe-area-inset-right,0px))}
-.term{border:1px solid var(--line);border-radius:12px;background:var(--panel);box-shadow:0 0 0 1px #0b2418,0 0 80px #12ff8a12;overflow:hidden}
-.bar{display:flex;align-items:center;gap:8px;padding:10px 14px;background:#0b2016;border-bottom:1px solid var(--line);color:var(--dim);font-size:13px}
-.bar i{width:12px;height:12px;border-radius:50%;background:#1f5a3c;flex:none}
+.term{border:1px solid var(--line);border-radius:12px;background:var(--panel);box-shadow:0 1px 2px #0d2a1a14,0 18px 50px #0d2a1a1f;overflow:hidden}
+.bar{display:flex;align-items:center;gap:8px;padding:10px 14px;background:#e9f1ec;border-bottom:1px solid var(--line);color:var(--dim);font-size:13px}
+.bar i{width:12px;height:12px;border-radius:50%;background:#ff5f57;flex:none}.bar i+i{background:#febc2e}.bar i+i+i{background:#28c840}
 .bar span{margin-left:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .body{padding:clamp(16px,3.5vw,36px)}
 section{scroll-margin-top:16px}
 .ps{color:var(--hi);overflow-wrap:anywhere}
 .ps em{color:var(--cy);font-style:normal}
 .out{margin:6px 0 26px}
-.big{font:700 clamp(38px,8vw,80px)/1 'Space Grotesk',sans-serif;letter-spacing:-.03em;color:#eafff2;text-shadow:0 0 28px #4dff9a55;margin:10px 0 8px}
+.big{font:700 clamp(38px,8vw,80px)/1 'Space Grotesk',sans-serif;letter-spacing:-.03em;color:#0f2219;margin:10px 0 8px}
 .dim{color:var(--dim)}
 .am{color:var(--am)}
 .pk{color:var(--pk)}
 a{color:var(--cy);text-underline-offset:3px}
-a:hover{color:#9fe0ff}
-b{color:#eafff2;font-weight:600}
+a:hover{color:#08457a}
+b{color:#0f2219;font-weight:600}
 p{margin:0 0 10px}
 .dirs{display:flex;flex-wrap:wrap;gap:6px 22px}
 .dirs a{text-decoration:none}
@@ -146,19 +146,17 @@ footer{color:var(--dim);font-size:13px;margin-top:18px}
           <li><span>Ament IH, DeBruyne N, <b>Wang F</b>+, Lin L+. Long-read RNA sequencing: a transformative technology for exploring transcriptome complexity in human diseases. <i class="am">Molecular Therapy</i> 33(3):883–894 (2025).</span></li>
           <li><span><b>Wang F*</b>, Xu Y*, Wang R*, … Xing Y, Lin L. TEQUILA-seq: a versatile and low-cost method for targeted long-read RNA sequencing. <i class="am">Nature Communications</i> 14:4760 (2023).<span class="note">Top 25 Life &amp; Biological Sciences Articles of 2023, Nature Communications</span></span></li>
           <li><span>Gao Y*, <b>Wang F*</b>, Wang R*, … Lin L, Xing Y. ESPRESSO: robust discovery and quantification of transcript isoforms from error-prone long-read RNA-seq data. <i class="am">Science Advances</i> 9(3):eabq5072 (2023).</span></li>
-          <li><span><b>Wang F</b>, Fu X, Chen P, … Hui J. SPSB1-mediated hnRNP A1 ubiquitylation regulates alternative splicing and cell migration in EGF signaling. <i class="am">Cell Research</i> 27(4):540–558 (2017).</span></li>
         </ol>
       </div>
       <div class="ps">feng@ccgm<em>:~$</em> ls publications/other/</div>
       <div class="out">
-        <ol class="pubs" style="counter-reset:p 6">
+        <ol class="pubs" style="counter-reset:p 5">
           <li><span>Liu Z, <b>Wang F</b>, Wang R, … Lin L, Xing Y. NanoTS: a deep learning tool for accurate SNP calling in nanopore long-read transcriptome data. <i class="am">Nature Methods</i> 23(10):1968–1972 (2026). <a href="https://doi.org/10.1038/s41592-026-03225-4">doi</a></span></li>
           <li><span>DeBruyne N, <b>Wang F</b>, Xu Y, Lin L. Evaluating the potential and limitations of nanopore adaptive sampling for targeted transcriptome sequencing. <i class="am">Genome Biology</i> 26(1):349 (2025).</span></li>
           <li><span>Ren Z, He J, … <b>Wang F</b>, … Cun Y. Isoform characterization of m6A in single cells identifies its role in RNA surveillance. <i class="am">Nature Communications</i> 16(1):5828 (2025).</span></li>
           <li><span>Caetano da Silva C, … <b>Wang F</b>, … Liao EC. Functional analysis of ESRP1/2 gene variants and CTNND1 isoforms in orofacial cleft pathogenesis. <i class="am">Communications Biology</i> 7:1040 (2024).</span></li>
           <li><span>El-Mayta R, … <b>Wang F</b>, … Mitchell MJ. A nanoparticle platform for accelerated in vivo oral delivery screening of nucleic acids. <i class="am">Advanced Therapeutics</i> 4(1):2000111 (2021).</span></li>
         </ol>
-        <p class="dim"># full record: <a href="https://orcid.org/0000-0001-8346-4692">ORCID 0000-0001-8346-4692</a></p>
       </div>
     </section>
 
@@ -183,7 +181,6 @@ footer{color:var(--dim);font-size:13px;margin-top:18px}
       <div class="ps">feng@ccgm<em>:~$</em> cat contact</div>
       <div class="out ls">
         <span class="dim">email</span><span><a href="mailto:WANGF3@chop.edu">WANGF3@chop.edu</a></span>
-        <span class="dim">orcid</span><span><a href="https://orcid.org/0000-0001-8346-4692">0000-0001-8346-4692</a></span>
         <span class="dim">github</span><span><a href="https://github.com/Max2W">github.com/Max2W</a></span>
       </div>
     </section>
@@ -198,7 +195,7 @@ footer{color:var(--dim);font-size:13px;margin-top:18px}
 {
 /* Genome-browser background: ideogram, ruler, coverage, isoform models, spliced reads, sequence */
 const svg=document.getElementById('genome');
-const C={hi:'#4dff9a',cy:'#5fc4ff',am:'#ffd76a',pk:'#ff7ab8',dim:'#2f7a55'};
+const C={hi:'#2fae6c',cy:'#3b8fd4',am:'#c98a1a',pk:'#e0568f',dim:'#9cc3ad'};
 const draw=()=>{
   const W=innerWidth,H=Math.max(innerHeight,screen.height||0),T=W*2; /* tile twice the width so the pan loops */
   let s=11;const r=()=>(s=s*16807%2147483647)/2147483647;
